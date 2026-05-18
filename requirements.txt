@@ -1,0 +1,15 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+langchain>=0.1.20
+langchain-core>=0.1.52
+langchain-google-genai>=1.0.3
+langgraph>=0.0.55
+sqlalchemy>=2.0.29
+psycopg2-binary>=2.9.9
+# Optional RAG dependencies (uncomment to enable)
+# langchain-community>=0.0.38
+# faiss-cpu>=1.7.4
+# pypdf>=4.2.0
+# sentence-transformers>=2.7.0
